@@ -5,4 +5,4 @@ Welcome to the Publishing-wiki wiki!
 `<button></button>`
 
 
-console.log('itay')
+``console.log('itay');``
